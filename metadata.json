@@ -1,0 +1,6 @@
+{
+  "name": "Numerix Print",
+  "description": "Applicazione per numerazione progressiva su immagini personalizzate con due campi stilizzabili, impaginazione multipla su fogli A4 ed esportazione in PDF e immagini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
